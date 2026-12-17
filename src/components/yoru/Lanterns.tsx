@@ -31,7 +31,7 @@ export function Lanterns() {
 
       <div className="relative mx-auto max-w-6xl px-[5vw]">
         <Reveal>
-          <p className="eyebrow text-moon">Capitolo 04</p>
+          <p className="eyebrow text-moon">Capitolo 05</p>
           <h2 className="mt-4 font-wide text-5xl font-extrabold text-foreground sm:text-8xl">
             Dopo la luce
           </h2>

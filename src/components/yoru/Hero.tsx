@@ -14,7 +14,7 @@ const CHAPTERS = [
   { n: "01", href: "#cancello", label: "Il cancello" },
   { n: "02", href: "#giardino", label: "Il giardino" },
   { n: "03", href: "#capitoli", label: "I capitoli" },
-  { n: "04", href: "#dopo-la-luce", label: "Dopo la luce" },
+  { n: "05", href: "#dopo-la-luce", label: "Dopo la luce" },
 ];
 
 /**
