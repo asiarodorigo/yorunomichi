@@ -39,31 +39,26 @@ const CHAPTERS = [
   {
     n: "01",
     name: "Il cancello nascosto",
-    minutes: 12,
     text: "Si lascia la strada. Le voci si abbassano da sole.",
   },
   {
     n: "02",
     name: "Cipresso bruciato",
-    minutes: 18,
     text: "Legno nero, profumo di resina e fumo antico.",
   },
   {
     n: "03",
     name: "Luce di lanterna",
-    minutes: 20,
     text: "Un sentiero di pietra, una fiamma ogni dieci passi.",
   },
   {
     n: "04",
     name: "Il giardino dormiente",
-    minutes: 22,
     text: "Aceri rossi, acqua ferma, la luna sopra il tetto.",
   },
   {
     n: "05",
     name: "Dopo la luce",
-    minutes: 18,
     text: "L'ultima sala. Si esce più lenti di come si è entrati.",
   },
 ];
@@ -200,7 +195,7 @@ function Index() {
               {CHAPTERS.map((c, i) => (
                 <li key={c.n}>
                   <Reveal delay={i * 80}>
-                    <div className="group grid grid-cols-[auto_minmax(0,1fr)_auto] items-baseline gap-x-5 gap-y-1 border-t border-border py-6 transition-[padding,background-color] duration-500 hover:bg-moon/10 hover:px-4 sm:gap-x-10">
+                    <div className="group grid grid-cols-[auto_minmax(0,1fr)] items-baseline gap-x-5 gap-y-1 border-t border-border py-6 transition-[padding,background-color] duration-500 hover:bg-moon/10 hover:px-4 sm:gap-x-10">
                       <span className="eyebrow text-moon">{c.n}</span>
                       <div className="min-w-0">
                         <h3 className="font-wide text-xl font-bold transition-colors group-hover:text-moon sm:text-3xl">
@@ -208,7 +203,6 @@ function Index() {
                         </h3>
                         <p className="mt-2 text-sm text-muted-foreground">{c.text}</p>
                       </div>
-                      <span className="eyebrow shrink-0 text-foreground/80">{c.minutes} min</span>
                     </div>
                   </Reveal>
                 </li>
