@@ -1,17 +1,9 @@
 import { createFileRoute } from "@tanstack/react-router";
 
-const petalsImg = {
-  url: "https://images.pexels.com/photos/11216401/pexels-photo-11216401.jpeg?auto=compress&cs=tinysrgb&w=1200",
-};
-const gate = {
-  url: "https://images.pexels.com/photos/7107625/pexels-photo-7107625.jpeg?auto=compress&cs=tinysrgb&w=1600",
-};
-const lantern = {
-  url: "https://images.pexels.com/photos/41269639/pexels-photo-41269639.jpeg?auto=compress&cs=tinysrgb&w=1200",
-};
-const torii = {
-  url: "https://images.pexels.com/photos/32510084/pexels-photo-32510084.jpeg?auto=compress&cs=tinysrgb&w=1600",
-};
+import petalsImg from "@/assets/falling-petals.jpg.asset.json";
+import gate from "@/assets/open-gate.jpg.asset.json";
+import lantern from "@/assets/stone-lantern.jpg.asset.json";
+import torii from "@/assets/torii-gate.jpg.asset.json";
 import { Hero } from "@/components/yoru/Hero";
 import { Lanterns } from "@/components/yoru/Lanterns";
 import { Petals } from "@/components/yoru/Petals";
