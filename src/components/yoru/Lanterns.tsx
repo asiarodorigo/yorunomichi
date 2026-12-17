@@ -1,6 +1,5 @@
 import { useState } from "react";
 
-import hall from "@/assets/after-light-hall.jpg.asset.json";
 import { cn } from "@/lib/utils";
 
 import { Reveal } from "./Reveal";
@@ -18,7 +17,7 @@ export function Lanterns() {
   return (
     <section id="dopo-la-luce" className="relative overflow-hidden py-28 sm:py-40">
       <img
-        src={hall.url}
+        src="/images/after-light-hall.jpg"
         alt="Una lunga sala del tempio con le finestre di carta illuminate"
         loading="lazy"
         className="absolute inset-0 h-full w-full object-cover transition-[filter] duration-1000"
