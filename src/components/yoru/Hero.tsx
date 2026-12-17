@@ -11,9 +11,10 @@ const LETTERS = [
 ];
 
 const CHAPTERS = [
-  { n: "01", href: "#cancello", label: "Il cancello" },
-  { n: "02", href: "#giardino", label: "Il giardino" },
-  { n: "03", href: "#capitoli", label: "I capitoli" },
+  { n: "01", href: "#cancello", label: "Il cancello nascosto" },
+  { n: "02", href: "#cancello", label: "Cipresso bruciato" },
+  { n: "03", href: "#giardino", label: "Luce di lanterna" },
+  { n: "04", href: "#giardino", label: "Il giardino dormiente" },
   { n: "05", href: "#dopo-la-luce", label: "Dopo la luce" },
 ];
 

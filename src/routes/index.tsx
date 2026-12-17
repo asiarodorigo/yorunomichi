@@ -117,7 +117,7 @@ function Index() {
           />
           <div className="relative mx-auto grid w-full max-w-6xl gap-10 px-[5vw] py-28 md:grid-cols-2">
             <Reveal>
-              <p className="eyebrow text-moon">Capitolo 01</p>
+              <p className="eyebrow text-moon">Capitoli 01 — 02</p>
               <h2 className="mt-4 font-wide text-4xl font-extrabold sm:text-6xl">
                 Cipresso bruciato, pietra consumata, un cancello lasciato aperto.
               </h2>
@@ -142,7 +142,7 @@ function Index() {
         <section id="giardino" className="relative mx-auto max-w-7xl px-[5vw] py-28 sm:py-36">
           <Reveal className="mb-10 flex flex-wrap items-end justify-between gap-4">
             <div>
-              <p className="eyebrow text-moon">Capitolo 02</p>
+              <p className="eyebrow text-moon">Capitoli 03 — 04</p>
               <h2 className="mt-4 font-wide text-4xl font-extrabold sm:text-6xl">
                 Il giardino dormiente
               </h2>
@@ -186,7 +186,7 @@ function Index() {
         <section id="capitoli" className="relative border-y border-border bg-card/40 py-28 sm:py-36">
           <div className="mx-auto max-w-6xl px-[5vw]">
             <Reveal>
-              <p className="eyebrow text-moon">Capitolo 03</p>
+              <p className="eyebrow text-moon">Il percorso</p>
               <h2 className="mt-4 max-w-4xl font-wide text-4xl font-extrabold sm:text-6xl">
                 Cinque capitoli, novanta minuti, una mente quieta.
               </h2>
