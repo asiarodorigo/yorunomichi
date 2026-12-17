@@ -1,14 +1,10 @@
 # Yorunomichi
 
-puoi crearmi un sito web come questo?
-
 This project was built with [Lovable](https://lovable.dev).
 
 **Live app**: https://yorunomichi.lovable.app
 
 ## Build with Lovable
-
-Continue developing this project in the [Lovable editor](https://lovable.dev/projects/cfdce6f9-f5f4-4132-9c8c-0d568ebe4753).
 
 - **Ship faster**: describe what you want to build and Lovable handles the code.
 - **Stay in sync**: every change made in Lovable is committed straight to this repository.
