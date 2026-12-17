@@ -1,9 +1,5 @@
 import { createFileRoute } from "@tanstack/react-router";
 
-import petalsImg from "@/assets/falling-petals.jpg.asset.json";
-import gate from "@/assets/open-gate.jpg.asset.json";
-import lantern from "@/assets/stone-lantern.jpg.asset.json";
-import torii from "@/assets/torii-gate.jpg.asset.json";
 import { Hero } from "@/components/yoru/Hero";
 import { Lanterns } from "@/components/yoru/Lanterns";
 import { Petals } from "@/components/yoru/Petals";
@@ -12,7 +8,7 @@ import { TiltCard } from "@/components/yoru/TiltCard";
 
 const TITLE = "YORU — Il sentiero della notte";
 const DESCRIPTION =
-  "Un'esperienza notturna giapponese in cinque capitoli: novanta minuti tra cipressi, pietra e luce di lanterna.";
+  "Un'esperienza notturna giapponese tra cipressi, pietra e luce di lanterna.";
 
 export const Route = createFileRoute("/")({
   head: () => ({
@@ -36,6 +32,11 @@ const NAV = [
 ];
 
 const CHAPTERS = [
+  {
+    n: "00",
+    name: "Il sentiero della notte",
+    text: "Dove il silenzio rivela l'invisibile.",
+  },
   {
     n: "01",
     name: "Il cancello nascosto",
@@ -106,7 +107,7 @@ function Index() {
         {/* 01 — the gate */}
         <section id="cancello" className="relative flex min-h-screen items-center overflow-hidden">
           <img
-            src={gate.url}
+            src="/images/open-gate.jpg"
             alt="Un vecchio cancello di cipresso bruciato lasciato socchiuso nella nebbia"
             loading="lazy"
             className="absolute inset-0 h-full w-full object-cover"
@@ -117,7 +118,7 @@ function Index() {
           />
           <div className="relative mx-auto grid w-full max-w-6xl gap-10 px-[5vw] py-28 md:grid-cols-2">
             <Reveal>
-              <p className="eyebrow text-moon">Capitoli 01 — 02</p>
+              <p className="eyebrow text-moon">Capitolo 01</p>
               <h2 className="mt-4 font-wide text-4xl font-extrabold sm:text-6xl">
                 Cipresso bruciato, pietra consumata, un cancello lasciato aperto.
               </h2>
@@ -142,7 +143,7 @@ function Index() {
         <section id="giardino" className="relative mx-auto max-w-7xl px-[5vw] py-28 sm:py-36">
           <Reveal className="mb-10 flex flex-wrap items-end justify-between gap-4">
             <div>
-              <p className="eyebrow text-moon">Capitoli 03 — 04</p>
+              <p className="eyebrow text-moon">Capitolo 02</p>
               <h2 className="mt-4 font-wide text-4xl font-extrabold sm:text-6xl">
                 Il giardino dormiente
               </h2>
@@ -154,7 +155,7 @@ function Index() {
           <div className="grid gap-4 md:grid-cols-3 md:grid-rows-2">
             <Reveal className="md:col-span-2 md:row-span-2">
               <TiltCard
-                src={torii.url}
+                src="/images/torii-gate.jpg"
                 alt="Un portale torii rosso sotto la luna, con rami di acero e ciliegio in primo piano"
                 label="Il portale"
                 index="01"
@@ -163,7 +164,7 @@ function Index() {
             </Reveal>
             <Reveal delay={120}>
               <TiltCard
-                src={lantern.url}
+                src="/images/stone-lantern.jpg"
                 alt="Una lanterna di pietra coperta di muschio che illumina un sentiero"
                 label="Lanterna"
                 index="02"
@@ -172,7 +173,7 @@ function Index() {
             </Reveal>
             <Reveal delay={240}>
               <TiltCard
-                src={petalsImg.url}
+                src="/images/falling-petals.jpg"
                 alt="Foglie d'acero e petali che cadono davanti alla luna rossa"
                 label="Momiji"
                 index="03"
@@ -182,13 +183,13 @@ function Index() {
           </div>
         </section>
 
-        {/* 03 — the five chapters */}
+        {/* 03 — the chapters */}
         <section id="capitoli" className="relative border-y border-border bg-card/40 py-28 sm:py-36">
           <div className="mx-auto max-w-6xl px-[5vw]">
             <Reveal>
               <p className="eyebrow text-moon">Il percorso</p>
               <h2 className="mt-4 max-w-4xl font-wide text-4xl font-extrabold sm:text-6xl">
-                Cinque capitoli, novanta minuti, una mente quieta.
+                Sei capitoli, una mente quieta.
               </h2>
             </Reveal>
             <ol className="mt-14">
