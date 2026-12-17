@@ -1,6 +1,8 @@
 import { useState } from "react";
 
-import hall from "@/assets/after-light-hall.jpg.asset.json";
+const hall = {
+  url: "https://images.pexels.com/photos/31410986/pexels-photo-31410986.jpeg?auto=compress&cs=tinysrgb&w=1600",
+};
 import { cn } from "@/lib/utils";
 
 import { Reveal } from "./Reveal";

@@ -1,7 +1,11 @@
 import { useEffect, useRef, type CSSProperties } from "react";
 
-import heroTemple from "@/assets/hero-temple.jpg.asset.json";
-import hill from "@/assets/hill-foreground.webp.asset.json";
+const heroTemple = {
+  url: "https://images.pexels.com/photos/31268064/pexels-photo-31268064.jpeg?auto=compress&cs=tinysrgb&w=2000",
+};
+const hill = {
+  url: "https://images.pexels.com/photos/10725327/pexels-photo-10725327.jpeg?auto=compress&cs=tinysrgb&w=1600",
+};
 
 const LETTERS = [
   { char: "Y", speed: 70, delay: 0 },
