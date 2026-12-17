@@ -154,3 +154,150 @@
     color: var(--color-foreground);
   }
 }
+
+/* ---------- YORU design system: night ink, bone white, crimson moon, lantern amber ---------- */
+@theme inline {
+  --font-display: "Archivo", ui-sans-serif, system-ui, sans-serif;
+  --font-sans: "Manrope", ui-sans-serif, system-ui, sans-serif;
+  --font-mincho: "Shippori Mincho", "Hiragino Mincho ProN", serif;
+  --color-moon: var(--moon);
+  --color-lantern: var(--lantern);
+  --color-ink: var(--ink);
+}
+
+:root,
+.dark {
+  color-scheme: dark;
+  --ink: oklch(0.13 0.025 275);
+  --moon: oklch(0.58 0.21 22);
+  --lantern: oklch(0.82 0.14 75);
+  --background: var(--ink);
+  --foreground: oklch(0.95 0.012 85);
+  --card: oklch(0.17 0.028 275);
+  --card-foreground: oklch(0.95 0.012 85);
+  --popover: oklch(0.17 0.028 275);
+  --popover-foreground: oklch(0.95 0.012 85);
+  --primary: var(--moon);
+  --primary-foreground: oklch(0.98 0.01 85);
+  --secondary: oklch(0.22 0.03 275);
+  --secondary-foreground: oklch(0.95 0.012 85);
+  --muted: oklch(0.2 0.028 275);
+  --muted-foreground: oklch(0.72 0.02 270);
+  --accent: var(--lantern);
+  --accent-foreground: oklch(0.16 0.03 60);
+  --border: oklch(1 0 0 / 12%);
+  --input: oklch(1 0 0 / 16%);
+  --ring: var(--moon);
+  --shadow-moon: 0 0 80px -10px color-mix(in oklab, var(--moon) 60%, transparent);
+  --shadow-lantern: 0 0 60px 4px color-mix(in oklab, var(--lantern) 55%, transparent);
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: var(--font-sans);
+  overflow-x: hidden;
+}
+
+::selection {
+  background: var(--moon);
+  color: var(--primary-foreground);
+}
+
+@utility font-wide {
+  font-family: var(--font-display);
+  font-stretch: 125%;
+  font-variation-settings: "wdth" 125;
+  text-transform: uppercase;
+  letter-spacing: -0.01em;
+  line-height: 0.95;
+}
+
+@utility eyebrow {
+  font-family: var(--font-display);
+  font-size: 0.7rem;
+  font-weight: 500;
+  text-transform: uppercase;
+  letter-spacing: 0.28em;
+}
+
+@utility vertical-jp {
+  writing-mode: vertical-rl;
+  font-family: var(--font-mincho);
+  letter-spacing: 0.4em;
+}
+
+/* scroll reveal */
+.reveal {
+  opacity: 0;
+  transform: translateY(36px);
+  transition:
+    opacity 1s cubic-bezier(0.2, 0.7, 0.2, 1),
+    transform 1s cubic-bezier(0.2, 0.7, 0.2, 1);
+  transition-delay: var(--delay, 0ms);
+}
+.reveal[data-visible="true"] {
+  opacity: 1;
+  transform: none;
+}
+
+@keyframes letter-rise {
+  from {
+    opacity: 0;
+    translate: 0 40%;
+  }
+  to {
+    opacity: 1;
+    translate: 0 0;
+  }
+}
+@keyframes fade-up {
+  from {
+    opacity: 0;
+    translate: 0 18px;
+  }
+  to {
+    opacity: 1;
+    translate: 0 0;
+  }
+}
+@keyframes lantern-flicker {
+  0%,
+  100% {
+    opacity: 1;
+  }
+  45% {
+    opacity: 0.86;
+  }
+  60% {
+    opacity: 0.95;
+  }
+}
+
+.hero-letter {
+  animation: letter-rise 1.4s cubic-bezier(0.2, 0.7, 0.2, 1) both;
+}
+.fade-up {
+  animation: fade-up 1.2s cubic-bezier(0.2, 0.7, 0.2, 1) both;
+}
+.lantern-lit {
+  animation: lantern-flicker 3.2s ease-in-out infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  .reveal {
+    opacity: 1;
+    transform: none;
+    transition: none;
+  }
+  .hero-letter,
+  .fade-up,
+  .lantern-lit {
+    animation: none;
+  }
+}

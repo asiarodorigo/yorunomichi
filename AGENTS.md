@@ -28,3 +28,7 @@ use the editor.
   own key and store it in Secrets.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
 <!-- LOVABLE:END -->
+
+## Motion
+- Scroll and pointer effects write CSS variables from one rAF-throttled listener and layers read them in `transform`/`opacity`; no animation library. Why: keeps the pinned scenes smooth and the bundle small.
+- Every motion effect is switched off under `prefers-reduced-motion`.
