@@ -1,8 +1,5 @@
 import { useEffect, useRef, type CSSProperties } from "react";
 
-import heroTemple from "@/assets/hero-temple.jpg.asset.json";
-import hill from "@/assets/hill-foreground.webp.asset.json";
-
 const LETTERS = [
   { char: "Y", speed: 70, delay: 0 },
   { char: "O", speed: 110, delay: 120 },
@@ -79,7 +76,7 @@ export function Hero() {
       <div className="sticky top-0 h-screen overflow-hidden">
         {/* temple + moon */}
         <img
-          src={heroTemple.url}
+          src="/images/hero-temple.jpg"
           alt="Un tempio giapponese nella nebbia, davanti a una grande luna rossa"
           fetchPriority="high"
           className="absolute inset-0 h-full w-full object-cover will-change-transform"
@@ -123,7 +120,7 @@ export function Hero() {
 
         {/* grass in front of the letters */}
         <img
-          src={hill.url}
+          src="/images/hill-foreground.webp"
           alt=""
           aria-hidden="true"
           className="pointer-events-none absolute -bottom-[6vh] left-1/2 h-[32vh] w-[220vw] sm:w-[120vw] max-w-none object-cover object-top will-change-transform sm:h-[44vh]"
