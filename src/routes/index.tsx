@@ -64,15 +64,6 @@ const CHAPTERS = [
   },
 ];
 
-function Mark() {
-  return (
-    <svg viewBox="0 0 32 32" className="h-7 w-7" aria-hidden="true">
-      <circle cx="16" cy="14" r="9" className="fill-moon" />
-      <path d="M4 25h24" className="stroke-foreground" strokeWidth="2" strokeLinecap="round" />
-    </svg>
-  );
-}
-
 function Index() {
   return (
     <div className="relative bg-background text-foreground">
@@ -80,7 +71,11 @@ function Index() {
 
       <header className="fixed inset-x-0 top-0 z-50 flex items-center justify-between px-[5vw] py-5 bg-linear-to-b from-background/85 to-transparent">
         <a href="#inizio" className="flex items-center gap-3" aria-label="YORU, torna all'inizio">
-          <Mark />
+          <img
+            src="/images/favicon.png"
+            alt="Logo YORU"
+            className="h-8 w-8 rounded-full object-cover"
+          />
           <span className="leading-none">
             <span className="block font-wide text-sm font-bold">Yoru</span>
             <span className="eyebrow mt-1 block text-[0.55rem] text-muted-foreground">
@@ -217,7 +212,11 @@ function Index() {
 
       <footer className="flex flex-wrap items-center justify-between gap-4 border-t border-border px-[5vw] py-8">
         <div className="flex items-center gap-3">
-          <Mark />
+          <img
+            src="/images/favicon.png"
+            alt="Logo YORU"
+            className="h-8 w-8 rounded-full object-cover"
+          />
           <span className="font-wide text-sm font-bold">Yoru</span>
         </div>
         <p className="font-mincho text-sm text-muted-foreground">夜の道</p>
